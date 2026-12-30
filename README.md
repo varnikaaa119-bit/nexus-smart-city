@@ -13,7 +13,7 @@
   <img alt="Status" src="https://img.shields.io/badge/status-development-orange"/>
 </p>
 
-> **Important:** This repository is a development snapshot based on the source notes and screenshots supplied for the project. Several dashboard values are explicitly simulated. The AI service currently reports `model_status: NOT_TRAINED`; do not interpret the displayed forecasts as validated ML predictions or live city telemetry.
+> **Important:** This is a development snapshot. Several dashboard values are simulated, and the AI service currently reports `model_status: NOT_TRAINED`, so forecasts shown are illustrative, not validated ML predictions or live city telemetry.
 
 ## Overview
 
@@ -31,20 +31,23 @@ The project is intended to grow into a modular platform with a web application, 
 
 ## Screenshots
 
-Screenshots will be added to this section after the original image files are uploaded to `docs/screenshots/`.
+### City overview: Godowlia
+![NEXUS overview showing the Godowlia area on the Varanasi map](docs/screenshots/01-overview-godowlia-map.png)
 
-## Features represented in the project
+### Place exploration: Assi Ghat
+![NEXUS place exploration showing Assi Ghat on the map](docs/screenshots/02-assi-ghat-map.png)
 
-- **City overview:** dashboard cards and district-level illustrative indicators.
-- **Place exploration:** location search and map-oriented exploration shown in the supplied UI screenshots.
-- **Traffic intelligence:** congestion comparisons and hourly pattern visualizations.
-- **Environment:** AQI, temperature, humidity, wind, and pollutant summary UI.
-- **Traffic forecast UI:** near-term forecast cards and chart presentation.
-- **AI assistant UI:** chat-style interface for questions about traffic, environment, predictions, and places.
-- **Service health endpoints:** Express API and FastAPI AI-engine health routes.
-- **Shared contracts:** TypeScript types for data source classification, roles, alerts, traffic, weather, and API responses.
+### Traffic overview
+![NEXUS traffic dashboard with congestion indicators](docs/screenshots/03-traffic-overview-dashboard.png)
 
-These are feature surfaces visible in the supplied code and screenshots. They do not imply that live provider integrations, authentication, a trained model, or production data pipelines are already implemented.
+### Environment dashboard
+![NEXUS environment dashboard with AQI and weather indicators](docs/screenshots/04-environment-dashboard.png)
+
+### Traffic predictions
+![NEXUS traffic forecast cards and hourly prediction chart](docs/screenshots/05-traffic-predictions.png)
+
+### NEXUS AI assistant
+![NEXUS AI assistant chat interface](docs/screenshots/06-nexus-ai-assistant.png)
 
 ## Architecture
 
@@ -248,7 +251,6 @@ Recommended next checks:
 ## Roadmap
 
 - [ ] Add the complete original source and verify all files against the working local project.
-- [ ] Add the six supplied screenshots under `docs/screenshots/`.
 - [ ] Add lockfiles and a pinned Python requirements file.
 - [ ] Add API schemas, validation, tests, and complete endpoint documentation.
 - [ ] Implement secure authentication and role-based authorization if required.
