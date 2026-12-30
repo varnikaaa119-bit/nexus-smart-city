@@ -31,19 +31,7 @@ The project is intended to grow into a modular platform with a web application, 
 
 ## Screenshots
 
-The screenshots below were supplied with the project. They are intended to document the UI design and visible workflows. **Image files still need to be added to `docs/screenshots/`** before the Markdown image embeds can render in this repository.
-
-| Overview and place search | Selected place map |
-|---|---|
-| `docs/screenshots/01-overview-godowlia-map.webp` | `docs/screenshots/02-assi-ghat-map.webp` |
-
-| Traffic dashboard | Environment dashboard |
-|---|---|
-| `docs/screenshots/03-traffic-overview-dashboard.webp` | `docs/screenshots/04-environment-dashboard.webp` |
-
-| Traffic predictions | NEXUS AI assistant |
-|---|---|
-| `docs/screenshots/05-traffic-predictions.webp` | `docs/screenshots/06-nexus-ai-assistant.webp` |
+Screenshots will be added to this section after the original image files are uploaded to `docs/screenshots/`.
 
 ## Features represented in the project
 
