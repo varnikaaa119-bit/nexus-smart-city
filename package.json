@@ -1,0 +1,30 @@
+{
+  "name": "nexus-smart-city",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXUS - AI-powered Smart City Digital Twin",
+  "workspaces": [
+    "apps/web",
+    "apps/api",
+    "packages/shared-types"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n WEB,API,AI -c cyan,blue,magenta \"npm run dev --workspace @nexus/web\" \"npm run dev --workspace @nexus/api\" \"npm run dev:ai\"",
+    "dev:web": "npm run dev --workspace @nexus/web",
+    "dev:api": "npm run dev --workspace @nexus/api",
+    "dev:ai": "cd services/ai-engine && python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000",
+    "build": "npm run build --workspace @nexus/web && npm run build --workspace @nexus/api",
+    "typecheck": "npm run typecheck --workspace @nexus/web && npm run typecheck --workspace @nexus/api",
+    "clean": "node -e \"const fs=require('node:fs');for(const p of ['apps/web/.next','apps/api/dist'])fs.rmSync(p,{recursive:true,force:true})\""
+  },
+  "devDependencies": {
+    "concurrently": "9.2.1"
+  },
+  "engines": {
+    "node": ">=22",
+    "npm": ">=10"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
